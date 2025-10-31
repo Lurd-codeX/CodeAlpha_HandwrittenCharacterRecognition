@@ -1,0 +1,10 @@
+.ipynb_checkpoints
+# Ignore editor and IDE files
+.vscode/
+.env
+venv/
+*.log
+.DS_Store
+
+# Ignore virtual environment folder
+my_env/
